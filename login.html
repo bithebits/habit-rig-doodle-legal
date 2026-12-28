@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Login with TikTok — Habit Rig Doodle Publisher</title>
-<meta name="description" content="Account owner sign-in for Habit Rig Doodle Publisher using TikTok Login Kit. Verifies the @bithebits account before uploading or publishing episodes.">
+<meta name="description" content="Creator sign-in for Habit Rig Doodle Publisher using TikTok Login Kit. Verify your TikTok account before uploading or publishing your episodes.">
 <style>
 :root{--ink:#14161f;--muted:#5b6070;--paper:#fffaf0;--line:#e8e2d4;--accent:#ffcf3f}
 *{box-sizing:border-box}
@@ -36,16 +36,16 @@ footer a{color:var(--muted)}
 <header><div class="wrap nav"><span class="logo-badge">✎</span><a href="./">Habit Rig Doodle Publisher</a></div></header>
 <main class="wrap">
   <h1>Login with TikTok</h1>
-  <p class="lead">This is the account-owner entry point for Habit Rig Doodle Publisher. Signing in with TikTok Login Kit verifies that the authorized account is <strong>@bithebits</strong> before the Publisher uploads or publishes any episode.</p>
+  <p class="lead">This is the creator entry point for Habit Rig Doodle Publisher. Sign in with TikTok Login Kit to verify your account, then review and publish your own episodes through the official Content Posting API.</p>
 
   <div class="card">
     <h2>What you are authorizing</h2>
     <ul>
-      <li><code>user.info.basic</code> — verify the signed-in account handle (@bithebits) before any upload.</li>
-      <li><code>video.upload</code> — upload the episode video file produced for this series.</li>
+      <li><code>user.info.basic</code> — verify your signed-in TikTok account before any upload.</li>
+      <li><code>video.upload</code> — upload a video file you choose to your TikTok inbox/drafts.</li>
       <li><code>video.publish</code> — publish the uploaded episode with its caption, the privacy setting you choose, and the AI-generated label.</li>
     </ul>
-    <p>The Publisher only posts episodes of this series to your own account. It does not access other users' accounts, send messages, or automate likes, follows or comments. You can revoke access at any time in TikTok's app settings. See our <a href="terms.html">Terms of Service</a> and <a href="privacy.html">Privacy Policy</a>.</p>
+    <p>The Publisher only posts to the account you authorize, only after you review the posting screen and press Post. It does not send messages or automate likes, follows or comments. You can revoke access at any time in TikTok's app settings. See our <a href="terms.html">Terms of Service</a> and <a href="privacy.html">Privacy Policy</a>.</p>
   </div>
 
   <div class="card">
@@ -63,7 +63,7 @@ footer a{color:var(--muted)}
     <ol>
       <li>TikTok shows its official authorization screen for Habit Rig Doodle Publisher.</li>
       <li>After you approve, TikTok redirects back to our callback page with a one-time authorization code.</li>
-      <li>The Publisher exchanges the code securely, verifies the account is @bithebits, and only then uploads and publishes queued episodes through the Content Posting API.</li>
+      <li>The Publisher exchanges the code securely, shows your verified creator profile and posting screen, and publishes only the episode you confirm through the Content Posting API.</li>
     </ol>
     <p>Questions? Contact <a href="mailto:bithebits@gmail.com">bithebits@gmail.com</a>.</p>
   </div>
