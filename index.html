@@ -1,9 +1,232 @@
 <!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Habit Rig Doodle Publisher</title>
-<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.65;color:#111}</style></head>
-<body><h1>Habit Rig Doodle Publisher</h1>
-<p>Habit Rig Doodle Publisher membantu Muhammad Rafly Syahputra menerbitkan video pendek edukasi kebiasaan ke akun TikTok @bithebits setelah pemilik akun memberi izin.</p>
-<ul><li><a href="terms.html">Terms of Service</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul>
-<p>Kontak: <a href="mailto:bithebits@gmail.com">bithebits@gmail.com</a></p>
-</body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Habit Rig Doodle — Short habit videos, published on schedule</title>
+<meta name="description" content="Habit Rig Doodle is a live short-video series about better daily habits, animated with an original rigged doodle character and published to Instagram, YouTube and TikTok by Habit Rig Doodle Publisher.">
+<style>
+:root{--ink:#14161f;--muted:#5b6070;--paper:#fffaf0;--card:#fff;--line:#e8e2d4;--accent:#ffcf3f;--accent2:#ff5d47;--teal:#0e9594;--dark:#14161f;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(255,250,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+.nav{display:flex;align-items:center;gap:22px;padding:14px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none}
+.logo-badge{width:38px;height:38px;border-radius:11px;background:var(--dark);color:var(--accent);display:grid;place-items:center;font-size:20px}
+.nav nav{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
+.nav nav a{text-decoration:none;color:var(--muted);font-weight:600;font-size:15px}
+.nav nav a:hover{color:var(--ink)}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--dark);transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-dark{background:var(--dark);color:#fff}
+.btn-light{background:#fff;color:var(--ink)}
+.btn-accent{background:var(--accent);color:var(--ink)}
+.hero{padding:64px 0 40px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+@media(max-width:820px){.hero{grid-template-columns:1fr}}
+.eyebrow{display:inline-block;background:#ffe9a8;border:1.5px solid var(--dark);border-radius:999px;padding:3px 14px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+h1{font-size:clamp(34px,5.4vw,54px);line-height:1.08;margin:16px 0 14px;letter-spacing:-.02em}
+h1 .hl{background:linear-gradient(transparent 62%,var(--accent) 62%)}
+.lead{font-size:18px;color:var(--muted);max-width:34em}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero-note{font-size:14px;color:var(--muted);margin-top:14px}
+.stage{background:var(--dark);border-radius:26px;padding:26px;color:#fff;box-shadow:0 24px 50px rgba(20,22,31,.25)}
+.stage .banner{background:#23263a;border-radius:12px;padding:12px 16px;font-weight:800;text-align:center;font-size:15px}
+.stage .banner b{color:var(--accent)}
+.stage .sub{text-align:center;font-weight:800;font-size:19px;margin:20px 0 6px;text-shadow:2px 2px 0 #000}
+.stage .chars{display:flex;justify-content:space-around;font-size:64px;padding:8px 0 2px}
+.stage .vs{align-self:center;background:var(--accent2);color:#fff;font-weight:800;border-radius:999px;padding:4px 14px;font-size:15px}
+.stage .choices{display:flex;gap:10px;margin-top:14px}
+.stage .choices span{flex:1;text-align:center;border-radius:12px;padding:9px 4px;font-weight:800;font-size:14px}
+.stage .choices .a{background:#cdeffd;color:#0b3b4d}.stage .choices .b{background:#ffe1d6;color:#5c1d0d}
+section{padding:52px 0}
+h2{font-size:clamp(26px,3.6vw,36px);margin:0 0 8px;letter-spacing:-.01em}
+.sub2{color:var(--muted);max-width:44em;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);padding:22px}
+.card h3{margin:10px 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.icon{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:23px;background:#fff3cf;border:1.5px solid var(--line)}
+.video-card{padding:0;overflow:hidden}
+.video-card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#ddd}
+.video-card .body{padding:18px 20px 20px}
+.video-card h3{margin:0 0 6px;font-size:17px;line-height:1.35}
+.meta{font-size:13px;color:var(--muted)}
+.links{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{display:inline-block;padding:7px 14px;border-radius:999px;border:1.5px solid var(--dark);font-weight:700;font-size:13.5px;text-decoration:none;background:#fff}
+.chip:hover{background:var(--accent)}
+.chip.soon{border-style:dashed;color:var(--muted);background:transparent}
+table{width:100%;border-collapse:collapse;background:#fff;border:1.5px solid var(--line);border-radius:var(--radius);overflow:hidden}
+th,td{text-align:left;padding:13px 16px;font-size:15px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#fff6dd;font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+tr:last-child td{border-bottom:none}
+.pill{display:inline-block;padding:2px 11px;border-radius:999px;font-size:12.5px;font-weight:700}
+.pill.live{background:#d9f5e3;color:#0c5a2e}.pill.queue{background:#ffe9a8;color:#6b4e00}.pill.plan{background:#e6e9f5;color:#33406e}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:step}
+.step{background:#fff;border:1.5px solid var(--line);border-radius:var(--radius);padding:22px}
+.step::before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--dark);color:var(--accent);font-weight:800;margin-bottom:12px}
+.step h3{margin:0 0 6px;font-size:17px}.step p{margin:0;color:var(--muted);font-size:15px}
+.dark-band{background:var(--dark);color:#fff;border-radius:28px;padding:44px 40px}
+.dark-band h2{color:#fff}.dark-band .sub2{color:#b9bdd0}
+.dark-band .btn{border-color:#fff}
+code{background:#23263a;color:#ffd76a;padding:2px 8px;border-radius:7px;font-size:13.5px}
+.faq details{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:12px}
+.faq summary{font-weight:700;cursor:pointer}
+.faq p{color:var(--muted);margin:10px 0 2px}
+footer{border-top:1px solid var(--line);padding:36px 0 48px;color:var(--muted);font-size:14.5px}
+footer .cols{display:flex;gap:28px;flex-wrap:wrap;justify-content:space-between}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="./"><span class="logo-badge">✎</span>Habit Rig Doodle</a>
+  <nav>
+    <a href="#videos">Live videos</a><a href="#how">How it works</a><a href="#publisher">Publisher</a>
+    <a href="#schedule">Schedule</a><a href="#faq">FAQ</a><a href="login.html">Login with TikTok</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <span class="eyebrow">Now publishing daily</span>
+      <h1>Small habits, drawn big. <span class="hl">Published on schedule.</span></h1>
+      <p class="lead">Habit Rig Doodle is a short-video series about better daily habits — sleep, focus, saving, mornings — acted out by an original rigged doodle character: <strong>Si Konsisten</strong> versus <strong>Si Nanti-Nanti</strong>. Every episode opens with a concrete choice: which team are you?</p>
+      <div class="hero-cta">
+        <a class="btn btn-dark" href="#videos">▶ Watch the latest episodes</a>
+        <a class="btn btn-light" href="login.html">Login with TikTok</a>
+      </div>
+      <p class="hero-note">Published by <strong>Habit Rig Doodle Publisher</strong> to the owner's own accounts — Instagram and YouTube are live now; TikTok publishing starts as soon as our developer app is approved.</p>
+    </div>
+    <div class="stage" aria-label="Example episode frame">
+      <div class="banner">TIM BANGUN SEKALI ALARM <b>ATAU</b> TIM TUNDA ALARM LIMA KALI?</div>
+      <p class="sub">“Lima menit lagi, katanya…”</p>
+      <div class="chars"><span>🌅</span><span class="vs">VS</span><span>😴</span></div>
+      <div class="choices"><span class="a">TIM BANGUN?</span><span class="b">TIM TUNDA!</span></div>
+    </div>
+  </div>
+
+  <section id="videos">
+    <h2>Live now</h2>
+    <p class="sub2">Real episodes, already published by the Publisher to Instagram Reels and YouTube Shorts. The same episodes are queued for TikTok and will be posted there through the official Content Posting API once the app audit is approved.</p>
+    <div class="grid">
+      <article class="card video-card">
+        <img src="https://i.ytimg.com/vi/ed5j_SptASw/hqdefault.jpg" alt="Thumbnail: Tim Bangun Sekali Alarm atau Tim Tunda Alarm Lima Kali?" loading="lazy">
+        <div class="body">
+          <h3>Tim Bangun Sekali Alarm atau Tim Tunda Alarm Lima Kali?</h3>
+          <p class="meta">Episode 1 · 37 seconds · Published 28 December 2026</p>
+          <div class="links">
+            <a class="chip" href="https://www.instagram.com/reel/Dhd7K4yMOMq/">Instagram Reel</a>
+            <a class="chip" href="https://www.youtube.com/shorts/ed5j_SptASw">YouTube Short</a>
+            <span class="chip soon">TikTok · queued</span>
+          </div>
+        </div>
+      </article>
+      <article class="card video-card">
+        <img src="https://i.ytimg.com/vi/BD5u6S1iYlQ/hqdefault.jpg" alt="Thumbnail: Bagian 2 — Tim Ponsel Jauh dari Kasur atau Tim Ponsel di Bantal?" loading="lazy">
+        <div class="body">
+          <h3>Bagian 2: Tim Ponsel Jauh dari Kasur atau Tim Ponsel di Bantal?</h3>
+          <p class="meta">Episode 2 · 39 seconds · Published 28 December 2026</p>
+          <div class="links">
+            <a class="chip" href="https://www.instagram.com/reel/DhecuYNuhut/">Instagram Reel</a>
+            <a class="chip" href="https://www.youtube.com/shorts/BD5u6S1iYlQ">YouTube Short</a>
+            <span class="chip soon">TikTok · queued</span>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="icon">🗓️</div>
+        <h3>New episodes every 4 hours</h3>
+        <p>Six short episodes a day at 03:49, 07:49, 11:49, 15:49, 19:49 and 23:49 WIB, plus two long-form YouTube videos a day. Series episodes are labelled “Bagian 1, 2, …” and each previous part is updated when the next part goes live.</p>
+        <div class="links"><a class="chip" href="#schedule">See the schedule</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How Habit Rig Doodle Publisher works</h2>
+    <p class="sub2">The Publisher is the owner's own tool for producing and posting this series. It only ever posts to the owner's accounts, with the owner's permission.</p>
+    <div class="steps">
+      <div class="step"><h3>Produce</h3><p>Each episode is animated in code with a jointed doodle rig — the character really walks, points, jumps and reacts — with an Indonesian voiceover and word-accurate subtitles.</p></div>
+      <div class="step"><h3>Quality check</h3><p>Every render passes automated QC: resolution, frame rate, duplicate frames, subtitle timing against the measured voiceover, and loudness.</p></div>
+      <div class="step"><h3>Authorize</h3><p>The account owner signs in with the platform's official login (for TikTok: Login Kit) and grants only the scopes needed to verify the account and publish.</p></div>
+      <div class="step"><h3>Publish</h3><p>The episode is posted through the official API with its caption, privacy setting and AI-generated label. Results are recorded so nothing is ever posted twice.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Features</h2>
+    <p class="sub2">Built for one creator, one series, three platforms.</p>
+    <div class="grid">
+      <div class="card"><div class="icon">⏰</div><h3>Scheduled production</h3><p>A new episode is produced and published every four hours, around the clock, in Indonesian with an upbeat voiceover.</p></div>
+      <div class="card"><div class="icon">🔌</div><h3>Official APIs only</h3><p>Posting happens through each platform's official API — Instagram, YouTube Data API, and TikTok Login Kit + Content Posting API. No browser automation, no third-party posting hubs.</p></div>
+      <div class="card"><div class="icon">🏷️</div><h3>AI label always on</h3><p>Episodes are declared as AI-generated / synthetic media wherever the platform supports the label.</p></div>
+      <div class="card"><div class="icon">🛡️</div><h3>Anti-duplicate registry</h3><p>Topics, file hashes and per-platform publish status are recorded, so an episode is never uploaded twice to the same platform.</p></div>
+      <div class="card"><div class="icon">🧩</div><h3>Series aware</h3><p>Multi-part stories carry “Bagian N” labels, and the previous part is updated with a note when the next part is live.</p></div>
+      <div class="card"><div class="icon">🎭</div><h3>Original characters</h3><p>Si Konsisten and Si Nanti-Nanti are drawn from scratch in code. No third-party assets, no medical claims — just everyday habit choices.</p></div>
+    </div>
+  </section>
+
+  <section id="publisher">
+    <h2>Publisher dashboard</h2>
+    <p class="sub2">Current publishing state of the series. Instagram and YouTube are live; TikTok episodes wait in the queue until the developer app audit is approved, then they are posted through the Content Posting API.</p>
+    <table>
+      <thead><tr><th>Episode</th><th>Instagram</th><th>YouTube</th><th>TikTok</th></tr></thead>
+      <tbody>
+        <tr><td>Tim Bangun Sekali Alarm atau Tim Tunda Alarm Lima Kali?</td>
+          <td><span class="pill live">Live</span></td><td><span class="pill live">Live</span></td><td><span class="pill queue">Queued</span></td></tr>
+        <tr><td>Bagian 2: Tim Ponsel Jauh dari Kasur atau Tim Ponsel di Bantal?</td>
+          <td><span class="pill live">Live</span></td><td><span class="pill live">Live</span></td><td><span class="pill queue">Queued</span></td></tr>
+        <tr><td>Next slot — new episode in production</td>
+          <td><span class="pill plan">Scheduled</span></td><td><span class="pill plan">Scheduled</span></td><td><span class="pill queue">Queued</span></td></tr>
+      </tbody>
+    </table>
+    <p class="hero-note">Account owner entry point: <a href="login.html"><strong>Login with TikTok</strong></a> — verifies the @bithebits account with Login Kit (<code>user.info.basic</code>) before any upload (<code>video.upload</code>) or publish (<code>video.publish</code>) action.</p>
+  </section>
+
+  <section id="schedule">
+    <h2>Publishing schedule</h2>
+    <p class="sub2">All times WIB (Asia/Jakarta). Short episodes run 30 seconds to 2 minutes.</p>
+    <table>
+      <thead><tr><th>Time</th><th>Instagram</th><th>TikTok</th><th>YouTube</th></tr></thead>
+      <tbody>
+        <tr><td>03:49</td><td>Short episode</td><td>Short episode*</td><td>Short</td></tr>
+        <tr><td>07:49</td><td>Short episode</td><td>Short episode*</td><td>Short</td></tr>
+        <tr><td>11:49</td><td>Short episode</td><td>Short episode*</td><td>Long-form (8–12 min)</td></tr>
+        <tr><td>15:49</td><td>Short episode</td><td>Short episode*</td><td>Short</td></tr>
+        <tr><td>19:49</td><td>Short episode</td><td>Short episode*</td><td>Long-form (8–12 min)</td></tr>
+        <tr><td>23:49</td><td>Short episode</td><td>Short episode*</td><td>Short</td></tr>
+      </tbody>
+    </table>
+    <p class="hero-note">* TikTok slots activate after the TikTok developer app audit is approved; until then those episodes are held in the queue shown above.</p>
+  </section>
+
+  <section>
+    <div class="dark-band">
+      <h2>For the account owner</h2>
+      <p class="sub2">Habit Rig Doodle Publisher posts only to @bithebits, only with the owner's authorization, and only the episodes produced for this series. It does not access other users' accounts, send messages, or automate likes, follows or comments.</p>
+      <a class="btn btn-accent" href="login.html">Login with TikTok</a>
+      <a class="btn btn-light" href="mailto:bithebits@gmail.com">Contact: bithebits@gmail.com</a>
+    </div>
+  </section>
+
+  <section id="faq" class="faq">
+    <h2>FAQ</h2>
+    <p class="sub2">Questions about the series and the Publisher.</p>
+    <details><summary>What is Habit Rig Doodle?</summary><p>A daily short-video series about better habits, animated with an original jointed doodle character. Each episode poses a choice — for example “Tim Bangun Sekali Alarm atau Tim Tunda Alarm Lima Kali?” — and viewers vote in the comments.</p></details>
+    <details><summary>Who can use the Publisher?</summary><p>Only the owner of the @bithebits accounts. The Publisher exists to post this series to the owner's own Instagram, YouTube and TikTok accounts.</p></details>
+    <details><summary>Why does it ask for TikTok permissions?</summary><p><code>user.info.basic</code> verifies that the signed-in account is @bithebits before anything is uploaded. <code>video.upload</code> uploads the episode file, and <code>video.publish</code> publishes it with the chosen caption, privacy setting and AI-generated label.</p></details>
+    <details><summary>Is the content AI-generated?</summary><p>Yes — animation, voiceover and music are generated in code, and episodes carry the AI-generated / synthetic-media label on platforms that support it.</p></details>
+    <details><summary>How do I contact the owner?</summary><p>Email <a href="mailto:bithebits@gmail.com">bithebits@gmail.com</a>. See also our <a href="terms.html">Terms of Service</a> and <a href="privacy.html">Privacy Policy</a>.</p></details>
+  </section>
+</main>
+
+<footer><div class="wrap cols">
+  <div><strong>Habit Rig Doodle Publisher</strong><br>Owned and operated by Muhammad Rafly Syahputra.<br>Contact: <a href="mailto:bithebits@gmail.com">bithebits@gmail.com</a></div>
+  <div><a href="terms.html">Terms of Service</a><br><a href="privacy.html">Privacy Policy</a><br><a href="login.html">Login with TikTok</a></div>
+  <div>Instagram · YouTube · TikTok<br>@bithebits</div>
+</div></footer>
+</body>
+</html>
